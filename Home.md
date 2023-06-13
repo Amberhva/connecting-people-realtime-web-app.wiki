@@ -1,7 +1,6 @@
 Neem eens een kijkje door mijn wiki:
 
-* 📄  [Debriefing]()
-* 🔍  [Analyseren]()
+* 🔍  [Analyseren](https://github.com/Amberhva/connecting-people-realtime-web-app/wiki/%F0%9F%94%8D-Analyseren)
 * ✏️  [Ontwerpen]()
 * 🔨  [Bouwen]()
 * 📑  [Integreren]()
